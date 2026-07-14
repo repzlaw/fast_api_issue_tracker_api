@@ -1,0 +1,16 @@
+[
+    {
+        "id": "c30f9643-3595-4fb4-8323-1bc51f95fbf8",
+        "title": "issue one",
+        "description": "test issue",
+        "status": "open",
+        "priority": "medium"
+    },
+    {
+        "id": "bbe6e910-f2fb-4562-88a5-65ea89e0dd9f",
+        "title": "bug on frontend",
+        "description": "this is really urgent. users can't access the frontend",
+        "status": "open",
+        "priority": "high"
+    }
+]
